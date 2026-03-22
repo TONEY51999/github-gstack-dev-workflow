@@ -1,7 +1,7 @@
 # gstack-dev-workflow
 
 <p align="center">
-  <h3 align="center">gstack-style 全栈开发工作流</h3>
+  <h3 align="center">gstack-style 全栈开发工作流 for WorkBuddy</h3>
   <p align="center">
     让 AI 分工协作，每个专精一件事
     <br />
@@ -10,14 +10,27 @@
     <a href="#使用指南">使用指南</a>
     ·
     <a href="#角色说明">角色说明</a>
+    ·
+    <a href="#与bmad的关系">与BMAD的关系</a>
   </p>
 </p>
 
 ---
 
+## ⚠️ 重要说明：与 BMAD 的关系
+
+**本项目是 WorkBuddy 官方 BMAD Agents 的快捷指令包装层，并非从零开发。**
+
+- WorkBuddy 官方已提供：`bmad-po`、`bmad-architect`、`bmad-dev`、`bmad-review`、`bmad-qa`、`bmad-sm`
+- 本项目提供：**快捷指令统一入口** (`/plan`、`/code`、`/ship` 等) + **全栈增强** + **中文优化**
+
+**如果你已经在用 BMAD Agents，本项目让你用得更方便；如果你还没用过，本项目帮你快速上手。**
+
+---
+
 ## 简介
 
-本项目受 Y Combinator 总裁 Garry Tan 开源的 **gstack** 启发，将 gstack 的核心理念移植到 WorkBuddy/CodeBuddy 平台，打造一套完整的全栈开发工作流。
+本项目受 Y Combinator 总裁 Garry Tan 开源的 **gstack** 启发，将 gstack 的核心理念（AI 分工协作）移植到 WorkBuddy 平台，结合官方 BMAD Agents，打造一套**更易用的全栈开发工作流**。
 
 **核心理念**：别让一个 AI 什么都干，给它装上不同人格，每个专精一件事。
 
@@ -30,7 +43,11 @@
 
 **根本原因**：一个人干一整个团队的活，结果就是什么都做了，什么都不精。
 
-**解决方案**：把工作拆分成 11 个专精角色，每个角色只负责一件事，通过快捷指令快速调用。
+**解决方案**：
+1. **复用 WorkBuddy 官方 BMAD Agents**（专业能力强）
+2. **提供快捷指令包装层**（使用更方便）
+3. **增加全栈开发支持**（前后端+数据库+小程序）
+4. **中文优化**（更符合国内开发者习惯）
 
 ---
 
@@ -171,7 +188,9 @@ AI: [调用 CloudBase MCP] 部署上线
 
 ---
 
-## 与原版 gstack 的对比
+## 对比分析
+
+### 与原版 gstack 的对比
 
 | 特性 | gstack (原版) | gstack-dev-workflow |
 |------|---------------|---------------------|
@@ -182,8 +201,30 @@ AI: [调用 CloudBase MCP] 部署上线
 | **后端支持** | 无 | Java/Go/Python/Node.js |
 | **部署方式** | 本地部署 | CloudBase 云开发 |
 | **角色数量** | 12 个 | 11 个 |
+| **核心能力** | 自研 | 基于 BMAD 包装 |
 
-详见 [docs/COMPARISON.md](docs/COMPARISON.md)
+**选择建议**：
+- 用 **Claude Code** → 选原版 gstack
+- 用 **WorkBuddy** → 选 gstack-dev-workflow
+- 需要**后端开发** → 选 gstack-dev-workflow
+- 需要**小程序开发** → 选 gstack-dev-workflow
+
+### 与 BMAD 官方 Agents 的对比
+
+| 维度 | BMAD 官方 Agents | gstack-dev-workflow |
+|------|------------------|---------------------|
+| **核心能力** | 强（官方维护） | 复用官方 |
+| **调用方式** | `/install bmad-po` 后对话调用 | 快捷指令 `/plan` |
+| **使用门槛** | 需要知道每个 Agent 的职责 | 只需记住 9 个指令 |
+| **全栈支持** | 通用开发 | 小程序+云开发增强 |
+| **中文优化** | 基础支持 | 深度优化 |
+
+**关系说明**：
+- **不是竞争关系**：我们依赖 BMAD，让它更易用
+- **类似关系**：BMAD = Linux 内核，我们 = Ubuntu 发行版
+- **价值**：降低使用门槛，增加场景优化
+
+详见 [docs/COMPARISON.md](docs/COMPARISON.md) | [docs/FAQ.md](docs/FAQ.md)
 
 ---
 

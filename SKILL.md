@@ -1,22 +1,31 @@
 ---
 name: gstack-dev-workflow
 description: |
-  gstack-style 全栈开发工作流 - 让AI分工协作，每个专精一件事。
-  提供11个专精角色覆盖完整软件开发生命周期：PO、架构师、设计师、前后端开发、
-  代码审查、QA测试、发布工程师、复盘大师。支持快捷指令：/dev /plan /arch 
-  /code /review /test /ship /retro。适用于小程序、Web、H5全栈开发。
+  gstack-style 全栈开发工作流 for WorkBuddy - 让AI分工协作，每个专精一件事。
+  基于 WorkBuddy 官方 BMAD Agents 的快捷指令包装层，提供9个快捷指令（/dev /plan 
+  /arch /code /review /test /ship /retro）统一调度 BMAD Agents。支持小程序、Web、
+  H5全栈开发。非 BMAD 替代品，而是让 BMAD 更易用的包装层。
 version: 2.0.0
-author: WorkBuddy Community
+author: 添福 (Toney)
 license: MIT
 ---
 
 # gstack-dev-workflow
 
+## ⚠️ 重要说明
+
+**本项目是 WorkBuddy 官方 BMAD Agents 的快捷指令包装层。**
+
+- 核心能力来自：`bmad-po`、`bmad-architect`、`bmad-dev`、`bmad-review`、`bmad-qa`、`bmad-sm`
+- 本项目提供：**快捷指令统一入口** + **全栈场景增强** + **中文优化**
+
+**不是 BMAD 替代品，而是让 BMAD 更易用的工具。**
+
 ## 简介
 
 一套完整的 gstack-style 全栈开发工作流，将软件开发拆分为11个专精角色，每个角色负责特定环节，通过快捷指令快速调用。
 
-**核心理念**：别让一个AI什么都干，给它装上不同人格，每个专精一件事。
+**核心理念**：别让一个 AI 什么都干，给它装上不同人格，每个专精一件事。
 
 ## 适用场景
 
